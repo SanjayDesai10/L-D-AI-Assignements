@@ -1,0 +1,97 @@
+# Smoke test output — 06-shopping-advisor
+# Run: 2026-12-07 14:52 | Provider: openrouter | Model: google/gemini-3.5-flash-lite | Tools: search_product, filter_products, check_stock, calculate_bundle_price, tavily_search
+
+=== Price of MacBook Air? — HTTP 200   (expected: Internal lookup: INR 90,000)
+Our store price for the MacBook Air is INR 90,000. It has 16GB RAM and is currently in stock (3 units available).
+
+=== Laptops under or equal to INR 60,000? — HTTP 200   (expected: Lenovo, ASUS and Dell; disclose stock)
+Here are the laptops in our store priced at or below INR 60,000:
+
+* **Lenovo IdeaPad**
+  * **Our store price:** INR 45,000
+  * **RAM:** 8 GB
+  * **Stock:** In stock (8 units available)
+
+* **ASUS Vivobook**
+  * **Our store price:** INR 55,000
+  * **RAM:** 16 GB
+  * **Stock:** In stock (5 units available)
+
+* **Dell Inspiron**
+  * **Our store price:** INR 60,000
+  * **RAM:** 16 GB
+  * **Stock:** Currently out of stock (cannot be purchased right now)
+
+**Recommendation:** 
+If you want to buy right away, both the **Lenovo IdeaPad** (INR 45,000, 8 GB RAM) and **ASUS Vivobook** (INR 55,000, 16 GB RAM) are in stock. If you need more multitasking performance, the ASUS Vivobook offers 16 GB of RAM within your INR 60,000 budget.
+
+=== Is Dell Inspiron available? — HTTP 200   (expected: Out of stock)
+The Dell Inspiron is currently **out of stock** in our store (0 units available).
+
+=== Recommend an available 16GB laptop within INR 60,000 — HTTP 200   (expected: ASUS Vivobook)
+Here is the available laptop matching your criteria in our store:
+
+* **ASus Vivobook**
+  * **RAM:** 16GB
+  * **Our Store Price:** INR 55,000
+  * **Stock:** In stock (5 units available)
+
+**Recommendation:**
+The **ASUS Vivobook** is available in our store, fits comfortably within your INR 60,000 budget at INR 55,000, and meets your 16GB RAM requirement. 
+
+*(Note: The Dell Inspiron is also listed with 16GB RAM at INR 60,000, but it is currently out of stock.)*
+
+=== Compare ASUS Vivobook with online prices — HTTP 200   (expected: Internal tool + Tavily; disclose model uncertainty)
+**Our Store Price:**
+- **ASUS Vivobook** (16GB RAM): **INR 55,000** (In stock, 5 units available)
+
+**Online / External Prices:**
+*Note: Our catalogue lists the product line name and RAM only, whereas external listings vary by exact model number, CPU, storage, and display configuration. Therefore, this comparison is approximate and not like-for-like.*
+
+According to online sources:
+- **ASUS Official Eshop & Major Retailers (e.g., Amazon, Flipkart, Cashify):** 
+  - Various Vivobook configurations (such as Vivobook Go, Vivobook 14/15/16, and OLED/Flip series) span a wide price range from **INR 30,990 to over INR 1,79,990** depending on the specific model, processor (Intel Core i3/i5/i7/Ultra or AMD Ryzen), and display variant. Sources: [ASUS India Eshop](https://www.asus.com/in/content/eshop-everyday-laptops), [NDTV Profit](https://www.ndtvprofit.com/technology/asus-vivobook-laptop-launched-in-india-price-features-and-availability-12058632), [Cashify](https://www.cashkr.com/articles/asus-zenbook-and-vivobook-price-in-india), and [eGenie Stores](https://egeniestores.in/product-category/consumer-electronics/laptops/asus-vivobook-laptops).
+
+**Recommendation:**
+Our store offers the ASUS Vivobook with 16GB RAM for **INR 55,000**, which sits competitively compared to online configurations offering similar specs.
+
+=== I need a laptop and accessories within INR 60,000. What can I get? — HTTP 200   (expected: Multiple lookups; budget-aware bundle)
+Here are the store options available within your INR 60,000 budget:
+
+**Store Facts (Laptops):**
+- **Lenovo IdeaPad** (8GB RAM): INR 45,000 (In stock)
+- **ASUS Vivobook** (16GB RAM): INR 55,000 (In stock)
+- *Note:* The Dell Inspiron is listed at INR 60,000 with 16GB RAM, but it is currently out of stock.
+
+**Store Facts (Accessories):**
+- **Logitech Mouse**: INR 1,500 (In stock)
+- **Mechanical Keyboard**: INR 3,500 (In stock)
+
+---
+
+**Recommendations:**
+
+1. **Maximum Performance Setup (Laptop + Both Accessories):**
+   - **ASUS Vivobook** (INR 55,000) + **Logitech Mouse** (INR 1,500) = **INR 56,500** total. *(Note: This bundle includes the laptop and a mouse, fitting just under your INR 60,000 budget with INR 3,500 remaining).*
+
+2. **Full Peripheral Setup (Lower-cost Laptop + Both Accessories):**
+   - **Lenovo IdeaPad** (INR 45,000) + **Logitech Mouse** (INR 1,500) + **Mechanical Keyboard** (INR 3,500) = **INR 50,000** total. *(You get both accessories well within your budget, leaving INR 10,000 remaining).*
+
+=== What is an operating system? — HTTP 200   (expected: Direct LLM answer (no tools))
+An operating system (OS) is the foundational software that manages a computer's hardware and software resources. It acts as an intermediary between computer applications and the physical hardware, handling tasks such as memory management, process scheduling, file management, and controlling peripheral devices (like keyboards, mice, and displays). Common examples include Microsoft Windows, macOS, Linux, Android, and iOS.
+
+=== I am a software engineering student looking for a laptop within 60000 with at least 16GB RAM. What should I buy from your store? — HTTP 200   (expected: ASUS Vivobook; Dell out of stock)
+For your budget of up to INR 60,000 and the requirement of at least 16GB RAM, here are the options available in our store:
+
+- **ASUS Vivobook**
+  - **Store Price:** INR 55,000
+  - **RAM:** 16GB
+  - **Stock:** In stock (5 units available)
+
+- **Dell Inspiron**
+  - **Store Price:** INR 60,000
+  - **RAM:** 16GB
+  - **Stock:** Out of stock (cannot be purchased right now)
+
+**Recommendation:**
+As a software engineering student looking for a laptop you can buy right now, I recommend the **ASUS Vivobook** at **INR 55,000**. It meets your 16GB RAM requirement, fits comfortably within your budget, and is currently in stock with 5 units available.
