@@ -1,0 +1,3 @@
+Customer Support Assistant running on http://localhost:3001
+Provider: openrouter | Model: google/gemini-3.5-flash-lite
+POST http://localhost:3001/support/reply

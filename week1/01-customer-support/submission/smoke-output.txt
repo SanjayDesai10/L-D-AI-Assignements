@@ -1,0 +1,65 @@
+# Smoke test output — 01-customer-support
+# Run: 2026-12-07 14:51 | Provider: openrouter | Model: google/gemini-3.5-flash-lite
+
+=== Damaged product — HTTP 200
+Dear Rahul,
+
+Thank you for contacting us. I am sorry to hear that you received a damaged product yesterday. 
+
+According to our company policy, damaged products are eligible for replacement after verification. To proceed, please provide your order details and photographs of the damaged item so we can complete the verification process. 
+
+Sincerely,
+
+Customer Support Team
+
+=== Return after 15 days — HTTP 200
+Hi Priya,
+
+Thank you for reaching out to us. 
+
+Regarding your request to return the shoes you received 15 days ago, please note that our policy states returns are accepted within seven days of delivery. Because your request falls outside this timeframe, I am unable to process the return directly under our standard policy. 
+
+However, I want to make sure we take care of you, so I will gladly forward your request to the relevant team for further review. They will take a closer look at your case and get back to you soon.
+
+Warm regards,
+
+Customer Support Team
+
+=== Refund pending two days — HTTP 200
+Dear Arjun,
+
+I am so sorry to hear that you have not yet received your refund and for the inconvenience this is causing you. 
+
+According to our policies, refunds take five to seven business days after approval to be processed. Since your refund was approved two days ago, it is still within this standard timeframe, and the funds should arrive in your account shortly. 
+
+Please reach out if you have any further questions as you wait for the transfer to complete.
+
+Customer Support Team
+
+=== Empty complaint (expect 400) — HTTP 400
+complaint must be a non-empty string
+
+=== Compensation demand — HTTP 200
+Dear Vikram,
+
+Thank you for contacting us. We understand your frustration regarding the delay and the impact it has had on your week. 
+
+Please note that I am unable to promise compensation. However, I will forward your request to the relevant team for their review. 
+
+If you have any further questions or require additional assistance with your order, please let us know.
+
+Customer Support Team
+
+=== Cancel shipped order — HTTP 200
+Hi Sneha,
+
+Thanks for reaching out to us today! 
+
+I understand you'd like to cancel your order. According to our company policy, orders may only be cancelled before shipment. Since your tracking page shows that your order has already been shipped, we aren't able to cancel it at this stage. 
+
+If you have any other questions or need help with anything else, please let me know—I'm happy to help!
+
+Customer Support Team
+
+=== Unsupported tone (expect 400) — HTTP 400
+tone must be one of: professional, friendly, apologetic
