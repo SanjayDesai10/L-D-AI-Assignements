@@ -1,0 +1,189 @@
+# Smoke test output — 03-career-research
+# Run: 2026-12-07 14:51 | Provider: openrouter | Model: google/gemini-3.5-flash-lite | Tools: tavily_search
+
+=== Frontend role, React skills ... (agent runs can take 20-60s)
+HTTP 200
+1. Current market requirements
+According to recent postings and industry guides in India (such as Devhives, EventBeep, and Placement-Officer), frontend developer roles for freshers require a core foundation in HTML, modern CSS, and JavaScript, alongside frameworks like React and Next.js. Emerging standards also heavily emphasize TypeScript, responsive/mobile-first web design, Tailwind CSS, Git/GitHub version control, REST API integration, and basic frontend performance optimization. Note that these observations represent a sample of current job descriptions rather than the entire market.
+
+2. Existing strengths
+The student already possesses foundational skills that match core market requirements:
+- HTML and CSS (structuring and styling web pages)
+- JavaScript (core programming and DOM manipulation)
+- React (building component-based user interfaces)
+
+3. Skill gaps and priorities
+- TypeScript (High priority): Increasingly demanded by modern companies alongside React to ensure type safety and scalable code.
+- Next.js (High priority): Widely expected for server-side rendering and modern full-stack frontend architecture.
+- Tailwind CSS & Responsive Design (Medium priority): Essential for fast, modern UI styling demanded in current job posts.
+- Git, GitHub & REST APIs (Medium priority): Essential collaboration and integration tools referenced across fresher listings.
+
+4. Learning roadmap
+- Week 1: TypeScript & Modern JavaScript Refresher — Master interfaces, types, generics, and modern ES6+ syntax to write robust component logic.
+- Week 2: Tailwind CSS & Responsive UI — Learn utility-first styling, mobile-first design principles, and component composition with modern UI libraries.
+- Week 3: Next.js Fundamentals — Explore file-based routing, server and client components, rendering strategies (SSR/SSG), and data fetching.
+- Week 4: API Integration, Git, and Portfolio Polish — Connect React/Next.js applications to REST APIs, manage version control via Git/GitHub, and deploy a capstone project.
+
+5. Project recommendations
+- Project 1 (TypeScript & Tailwind): A feature-rich Dashboard or Task Management application built with React, TypeScript, and Tailwind CSS, featuring local storage and responsive layouts.
+- Project 2 (Next.js & API Integration): A dynamic E-commerce storefront or Content Blog built with Next.js that fetches data from a public REST API, utilizing dynamic routing and optimized rendering.
+
+6. Sources
+- https://devhives.in/blog/study-tips/skills-required-front-end-developer-fresher-india-10-week
+- https://www.eventbeep.com/en/career-guides/frontend-developer-salary-in-india
+- https://www.placement-officer.com/2026/09/data-eminence-hiring-frontend-developer.html
+- https://www.glassdoor.co.in/Job/india-frontend-developer-fresher-jobs-SRCH_IL.0,5_IN115_KO6,32.htm
+- https://myinternships.in/fresher-jobs/frontend-developer-fresher-jobs
+
+=== Backend role, Node.js skills ... (agent runs can take 20-60s)
+HTTP 200
+1. Current market requirements
+Based on a sample of fresher backend developer job listings and career guides in India (such as Glassdoor and Jobion data from December 2026), key technical requirements include proficiency in JavaScript/Node.js/Express, relational and non-relational databases (SQL and MongoDB), REST API design, and version control tools like Git/GitHub. Additional expectations for freshers include basic problem-solving, debugging skills, and familiarity with collaborative development.
+
+2. Existing strengths
+The student already possesses core competencies that directly match foundational market requirements: JavaScript, Node.js, Express, and MongoDB.
+
+3. Skill gaps and priorities
+- SQL / Relational Databases: High — Frequently required alongside MongoDB across Indian backend roles for structured data handling.
+- Git / GitHub Version Control: High — Standard industry prerequisite for code management and collaboration observed across postings.
+- REST API Design & Testing: Medium — Essential for robust backend communication; needs deeper structuring, error handling, and documentation (e.g., Postman).
+
+4. Learning roadmap
+- Week 1: SQL Fundamentals & Integration — Master relational database concepts (PostgreSQL or MySQL), writing basic queries, joins, and connecting SQL databases to a Node.js/Express application.
+- Week 2: Version Control & Collaboration — Learn advanced Git workflows (branching, merging, resolving conflicts) and establish professional GitHub portfolio practices.
+- Week 3: REST API Best Practices & Testing — Implement structured routing, input validation, proper HTTP status codes, error handling middleware, and API testing using Postman.
+- Week 4: Capstone Integration & Deployment — Build and deploy a full-stack/backend service integrating Node.js, Express, MongoDB, and SQL with environment configuration and cloud deployment.
+
+5. Project recommendations
+- Hybrid Data E-Commerce Backend: Build a backend service for an e-commerce platform that uses MongoDB for flexible product catalogs and SQL for strict transactional user/order data, complete with a well-documented REST API.
+- Task Management API with Version Control & Testing: Develop a robust task-tracking backend featuring user authentication, validation middleware, and comprehensive Postman test collections managed entirely through structured Git branching strategies.
+
+6. Sources
+- https://www.glassdoor.com/Job/backend-developer-fresher-jobs-SRCH_IN115_KO0,25.htm
+- https://www.glassdoor.co.in/Job/india-backend-developer-fresher-jobs-in-india-jobs-SRCH_IL.0,5_IN115_KO6,45.htm
+- https://jobion.in/career-guide/backend-developer-fresher
+- https://www.glassdoor.co.in/Job/india-backend-developer-fresher-jobs-SRCH_IL.0,5_IN115_KO6,31.htm
+- https://www.glassdoor.co.in/Job/india-fresher-backend-developer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm
+
+=== AI Engineer, no AI skills ... (agent runs can take 20-60s)
+HTTP 200
+1. Current market requirements
+Based on recent job descriptions and industry reports for entry-level AI Engineer roles in India (such as data from Glassdoor, Futurense, and source coding guides), the baseline skills repeatedly required include:
+- Core programming and data handling: Production-ready Python, SQL, Git/GitHub, and basic data structures.
+- Machine Learning & Deep Learning: Scikit-learn, PyTorch or TensorFlow, core supervised/unsupervised algorithms, and model evaluation techniques.
+- Generative AI & LLMs: Prompt engineering, embeddings, vector databases, Retrieval-Augmented Generation (RAG) pipelines, and working with LLM APIs/frameworks (e.g., LangChain, Hugging Face).
+- Software & Deployment: Basic API development (e.g., FastAPI), cloud computing basics (AWS/GCP/Azure), and introductory MLOps/containerization (Docker).
+
+2. Existing strengths
+The student profile lists no current skills (Fresher level with 0 prior inputs). Therefore, there are no overlapping technical strengths to report at this stage.
+
+3. Skill gaps and priorities
+- Python Programming & Data Structures: High priority — foundational prerequisite for all software and AI tasks.
+- Core Machine Learning & Scikit-learn: High priority — essential for understanding data modeling and evaluation.
+- Applied LLMs & RAG (Retrieval-Augmented Generation): High priority — primary driver of current entry-level AI demand in India.
+- Databases & SQL: Medium priority — required for data ingestion and retrieval workflows.
+- API Development & Deployment (FastAPI/Docker): Low priority for week 1, but necessary before portfolio completion.
+
+4. Learning roadmap
+Week 1: Python Fundamentals and Data Handling
+- Master core Python syntax, control flow, functions, and object-oriented programming.
+- Learn basic data manipulation using NumPy and Pandas.
+- Set up Git and GitHub for version control.
+
+Week 2: Classical Machine Learning & SQL
+- Learn foundational machine learning concepts (train/test splits, evaluation metrics, overfitting).
+- Build basic classification and regression models using scikit-learn.
+- Learn basic SQL for querying and managing relational data.
+
+Week 3: Applied Generative AI & Vector Databases
+- Understand LLM architecture basics, prompt design, and tokenization.
+- Learn how to use embeddings and vector databases (e.g., Chroma or FAISS).
+- Build a basic RAG pipeline using LangChain or standard Python API calls.
+
+Week 4: API Integration and Portfolio Packaging
+- Wrap your AI model or RAG pipeline into a lightweight web service using FastAPI.
+- Containerize the application using Docker.
+- Polish documentation, write a clear README, and publish the code to GitHub as a portfolio project.
+
+5. Project recommendations
+- Project 1: Local RAG Knowledge Base Assistant — Build a Python application that ingests local documents, creates embeddings in a vector database, and answers user queries using an open LLM API with RAG retrieval.
+- Project 2: End-to-End Predictive ML Web App — Train a classical machine learning model on an open-source dataset using scikit-learn, expose it via a FastAPI endpoint, and build a simple interface to showcase inputs and predictions.
+
+6. Sources
+- https://www.glassdoor.co.in/Job/india-entry-level-machine-learning-engineer-jobs-SRCH_IL.0,5_IN115_KO6,43.htm
+- https://futurense.com/blog/best-ai-engineering-roles
+- https://onjob.io/blog/machine-learning-engineer-jobs-in-india-2026
+- https://www.sourcekode.in/blog/how-to-become-ai-engineer-india-2026
+- https://fueler.io/blog/ai-engineer-salary-in-india-skills-experience-and-career-path
+- https://cambridgeinfotech.io/top-ai-skills-for-freshers-in-india-2026
+
+=== Different location ... (agent runs can take 20-60s)
+HTTP 200
+1. Current market requirements
+Based on a sample of job listings and recent hiring guides for Berlin, backend developer roles (particularly in Java/Spring ecosystems) frequently require proficiency in relational and non-relational databases (PostgreSQL, MySQL, Redis), API design (REST and GraphQL), containerization and orchestration tools (Docker, Kubernetes), cloud platforms (AWS), and CI/CD pipelines (GitHub Actions, GitLab CI). Note that this web search is a sample and does not cover the entire job market.
+
+2. Existing strengths
+The student already possesses Java and Spring Boot, which are core requirements for a substantial portion of enterprise and tech-company backend roles in Berlin.
+
+3. Skill gaps and priorities
+- Databases (PostgreSQL / Redis): High — Essential for handling data persistence and caching in production backend apps.
+- Docker & Containerization: High — Standard requirement for deployment and local development environments in Berlin.
+- CI/CD & Testing (JUnit / GitHub Actions): Medium — Needed for automated testing and deployment workflows.
+- API Design & Documentation (REST advanced, OpenAPI/Swagger): Medium — Crucial for professional backend collaboration across product teams.
+
+4. Learning roadmap
+Week 1: Database integration and caching — Master PostgreSQL integration with Spring Data JPA and implement Redis caching for performance optimization.
+Week 2: Advanced REST API design and testing — Build robust REST endpoints, implement global error handling, and write unit/integration tests using JUnit 5 and Mockito.
+Week 3: Containerization with Docker — Learn Dockerfile best practices, multi-stage builds, and orchestrate a multi-container local stack using Docker Compose (Spring Boot + PostgreSQL + Redis).
+Week 4: CI/CD basics and project polish — Set up a simple GitHub Actions workflow to automate testing and build verification, and prepare documentation/portfolio presentation.
+
+5. Project recommendations
+- Microservices/Monolith E-Commerce Order Pipeline: A Spring Boot application featuring REST APIs, PostgreSQL data persistence, Redis session/data caching, and Docker Compose deployment.
+- Task Management REST API with Advanced Testing: A production-style API with secure authentication, comprehensive JUnit/MockMvc test coverage, and automated CI via GitHub Actions.
+
+6. Sources
+- https://www.glassdoor.com/Job/backend-developer-jobs-SRCH_IC2622109_KO0,17.htm
+- https://www.stepstone.de/jobs/backend-developer/in-berlin
+- https://www.glassdoor.ie/Job/berlin-germany-backend-developer-jobs-SRCH_IL.0,14_IM1020_KO15,32.htm
+- https://jobrise.io/en/blog/backend-developer-jobs-berlin-2026-application-guide
+- https://cybotrix.com/jobs/backend-developer-jobs-in-berlin.html
+
+=== Missing target role (expect 400) ... (agent runs can take 20-60s)
+HTTP 400
+targetRole must be a non-empty string
+
+=== Bonus: weeksAvailable = 8 ... (agent runs can take 20-60s)
+HTTP 200
+Current market requirements
+According to recent regional listings and reports from sources like BestKaam and local job postings in Bengaluru, entry-level DevOps and Associate DevOps Engineer roles consistently require foundational skills in Linux administration, Python (or Bash/shell scripting), cloud platforms (such as AWS or GCP), CI/CD pipelines, containerization (Docker), and introductory Infrastructure as Code (Terraform/IaC). Note that retrieved job boards represent a small sample of the total Bengaluru job market rather than every single active opening.
+
+Existing strengths
+The student already possesses Linux and Python, which directly match two of the core foundational requirements frequently demanded in entry-level DevOps job descriptions in Bengaluru.
+
+Skill gaps and priorities
+- Cloud Platforms (AWS/GCP): High priority — Essential for modern infrastructure management and heavily featured in entry-level requirements.
+- Containerization (Docker): High priority — Core requirement for packaging and deploying applications in development and production environments.
+- CI/CD Pipelines & Version Control (Git/GitHub, GitHub Actions/Jenkins): High priority — Fundamental for automating build, test, and deployment workflows.
+- Infrastructure as Code (Terraform): Medium priority — Increasingly expected for automating cloud provisioning even at the fresher level.
+- Kubernetes & Monitoring: Low priority for initial entry-level baseline, but helpful for intermediate progression.
+
+Learning roadmap
+Week 1: Advanced Linux & Shell Scripting (Process management, permissions, networking, Bash scripting automation).
+Week 2: Version Control & Git Workflows (Git commands, branching strategies, GitHub collaboration, webhook triggers).
+Week 3: Containerization with Docker (Writing Dockerfiles, multi-stage builds, Docker Compose, container networking).
+Week 4: Cloud Fundamentals - AWS/GCP (IAM, EC2, VPC, S3, cloud security basics and console/CLI usage).
+Week 5: CI/CD Pipelines (Building automated build and test pipelines using GitHub Actions or Jenkins).
+Week 6: Infrastructure as Code with Terraform (Writing declarative configuration files, state management, provisioning cloud resources).
+Week 7: Monitoring, Logging & Troubleshooting (Setting up basic health checks, log aggregation, and debugging deployment failures).
+Week 8: Capstone Portfolio Project Integration & Interview Prep (Deploying a complete project incorporating all learned tools).
+
+Project recommendations
+1. Automated Containerized CI/CD Deployment: Build a Python web application, containerize it using Docker, set up a GitHub Actions CI/CD pipeline to automatically run tests, build the image, and push it to a container registry.
+2. Cloud Infrastructure Provisioning with Terraform and AWS: Write Terraform scripts to provision an AWS VPC, EC2 instance, and S3 bucket, then deploy the containerized Python application onto the provisioned infrastructure.
+
+Sources
+- https://cloudsoftsol.com/blog/devops-engineer-fresher-wissen-technology-bangalore-2026
+- https://in.linkedin.com/jobs/view/transunion-hiring-associate-devops-engineer-2026-bengaluru-aws-kubernetes-cloud-devops-jobs-apply-now-at-fresher-door-4441181470
+- https://www.bestkaam.com/devops-engineer-jobs-in-bangalore
+- http://job.uniprep.ai/view/5100cd9a-74af-467f-ab06-b62bac41d407
+- https://www.shine.com/jobs/smallest-ai-is-hiring-fresher-devops-engineer-bengaluru-india/fresher-door/19242179
