@@ -1,0 +1,25 @@
+{
+  "name": "02-interview-evaluator",
+  "version": "1.0.0",
+  "description": "AI Interview Feedback System — evaluates interview answers with LangChain + Gemini",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/google": "^0.2.17",
+    "@langchain/openai": "^1.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.8"
+  }
+}
