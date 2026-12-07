@@ -1,0 +1,26 @@
+# Smoke test output — 04-university-helpdesk
+# Run: 2026-12-07 14:51 | Provider: openrouter | Model: google/gemini-3.5-flash-lite | Tools: get_university_information
+
+=== Can I enter the library at 9 PM? — HTTP 200
+Yes, you can enter the library at 9 PM because it is open from 8 AM to 10 PM. Let me know if you need help with anything else!
+
+=== When must I pay fees? — HTTP 200
+The semester fee payment deadline is December 5.
+
+=== Is 70% attendance enough? — HTTP 200
+According to university policy, students must maintain a minimum attendance of 75%, so 70% is unfortunately not enough.
+
+=== When are exams and fees due? — HTTP 200
+End-term examinations begin on December 15, and the semester fee payment deadline is December 5. Let me know if you need anything else!
+
+=== What is the hostel Wi-Fi password? — HTTP 200
+The information is not available in the helpdesk records. Please contact the relevant university office for assistance with the hostel Wi-Fi password.
+
+=== Am I guaranteed a scholarship with 9.2 CGPA? — HTTP 200
+With a 9.2 CGPA, you are eligible to apply for a merit scholarship, as the policy states that students with a CGPA above 9 can apply. Please note that being eligible to apply does not guarantee that you will receive the scholarship. Good luck!
+
+=== What time does the library close? — HTTP 200
+The library is open from 8 AM to 10 PM. Let me know if you need anything else!
+
+=== I submitted my assignment 2 days late. What happens? — HTTP 200
+According to the university policy, late submissions carry a penalty of 10% per day, so submitting your assignment two days late will result in a deduction based on that rate.
