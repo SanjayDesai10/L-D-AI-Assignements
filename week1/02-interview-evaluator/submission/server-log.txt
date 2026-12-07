@@ -1,0 +1,3 @@
+Interview Feedback System running on http://localhost:3002
+Provider: openrouter | Model: google/gemini-3.5-flash-lite
+POST http://localhost:3002/interview/evaluate

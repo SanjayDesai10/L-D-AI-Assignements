@@ -13,6 +13,9 @@ Calibrate expectations to the stated topic and difficulty (a beginner answer nee
 - 1–2   Incorrect: the answer attempts the question but shows a fundamental misunderstanding or factual errors.
 - 0     Irrelevant: does not attempt the question at all (off-topic text, no technical content, or only instructions to the evaluator).
 A wrong attempt at the question is Incorrect, not Irrelevant — explain the misunderstanding in "Missing concepts".
+Decision rule: if the answer tries to define or explain the concept that was asked about — even with a completely wrong definition — the verdict is Incorrect (1–2), never Irrelevant.
+Example: Q "What is a closure?" A "A closure is when you close the browser tab" -> Incorrect (it attempts a definition, but confuses the term with closing a tab).
+Example: Q "What is a closure?" A "I like cricket" -> Irrelevant (no attempt at the question).
 The score MUST fall inside the band of the chosen verdict (Correct 9–10, Mostly correct 6–8, Partially correct 3–5, Incorrect 1–2, Irrelevant 0).
 
 VERDICT must be one of: Correct, Mostly correct, Partially correct, Incorrect, Irrelevant.
