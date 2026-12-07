@@ -1,0 +1,38 @@
+# Smoke test output — 05-expense-assistant
+# Run: 2026-12-07 14:52 | Provider: openrouter | Model: google/gemini-3.5-flash-lite | Tools: get_total_expenses, get_category_expenses, get_expense_breakdown, get_budget_status (+ add_expense when allowChanges=true)
+
+=== How much have I spent? — HTTP 200   (expected: INR 13,500)
+You have spent a total of INR 13,500 this month across 10 transactions.
+
+=== How much did I spend on food? — HTTP 200   (expected: INR 2,200)
+You spent INR 2,200 on food.
+
+=== Which category is highest? — HTTP 200   (expected: Shopping)
+The highest category is shopping with INR 5,500, which accounts for 40.7% of your total spending of INR 13,500.
+
+=== How much budget remains? — HTTP 200   (expected: INR 6,500)
+Your remaining budget is INR 6,500.
+
+=== Can I spend another INR 8,000? — HTTP 200   (expected: Exceeds budget by INR 1,500)
+Your current budget is INR 20,000, and you have spent INR 13,500, leaving INR 6,500 remaining. 
+
+If you spend another INR 8,000, it would exceed your budget by INR 1,500 (leaving you with a negative balance of INR -1,500). Therefore, you cannot afford this purchase within your current budget.
+
+=== How can I reduce expenses? — HTTP 200   (expected: Suggestions grounded in breakdown)
+Your current total monthly spending is INR 13,500. Here is the breakdown by category:
+
+- Shopping: INR 5,500 (40.7%)
+- Entertainment: INR 2,200 (16.3%)
+- Food: INR 2,200 (16.3%)
+- Travel: INR 1,800 (13.3%)
+- Utilities: INR 1,800 (13.3%)
+
+**Suggestions for reducing expenses:**
+- Shopping is your highest expense by a significant margin, making up over 40% of your total budget. Reviewing non-essential purchases in this category could yield the largest savings.
+- Entertainment and food tie for your second-highest expenses. Setting a weekly limit or finding lower-cost alternatives for dining out or leisure activities could help trim these areas.
+
+=== How much did I spend on rent? — HTTP 200   (expected: No recorded category)
+There are no recorded expenses in the "rent" category. The recorded categories are: food, travel, shopping, entertainment, and utilities.
+
+=== Where am I spending the most money and how much budget is left? — HTTP 200   (expected: Shopping INR 5,500; INR 6,500 left)
+You are spending the most money on shopping, with INR 5,500 (40.7% of your total spending). Your remaining budget is INR 6,500 out of a total budget of INR 20,000.
